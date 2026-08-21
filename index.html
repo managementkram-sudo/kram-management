@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kram Management — professional property management services in Miami, Florida.">
+  <title>Kram Management | Property Manager</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Kram Management home">
+      <img src="kram-signature.png" alt="Kram Management signature logo">
+      <span>PROPERTY MANAGER</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="#contact">Get in Touch</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">KRAM MANAGEMENT</p>
+        <h1>Property management with care, clarity, and consistency.</h1>
+        <p class="lead">Professional support for property owners who want dependable day-to-day management and a better experience for their residents.</p>
+        <div class="hero-actions">
+          <a class="button dark" href="#contact">Request a Consultation</a>
+          <a class="button light" href="#services">Explore Services</a>
+        </div>
+      </div>
+      <div class="hero-mark">
+        <img src="kram-signature.png" alt="">
+        <div class="mark-title"><span></span>PROPERTY MANAGER<span></span></div>
+      </div>
+    </section>
+
+    <section class="intro">
+      <p class="eyebrow">A PERSONAL APPROACH</p>
+      <h2>We help protect your property while making management simpler.</h2>
+      <p>From communication and coordination to the details that keep a property running smoothly, Kram Management is focused on responsive service, organized management, and long-term relationships.</p>
+    </section>
+
+    <section id="services" class="services">
+      <div class="section-heading">
+        <p class="eyebrow">SERVICES</p>
+        <h2>Thoughtful management for your property.</h2>
+      </div>
+      <div class="service-grid">
+        <article><span>01</span><h3>Property Oversight</h3><p>Organized day-to-day attention to the needs of your property and its residents.</p></article>
+        <article><span>02</span><h3>Resident Communication</h3><p>Clear, professional communication designed to keep requests and expectations moving forward.</p></article>
+        <article><span>03</span><h3>Maintenance Coordination</h3><p>Helping coordinate property needs and service providers with attention to timing and follow-through.</p></article>
+        <article><span>04</span><h3>Owner Support</h3><p>Practical communication and reporting to help owners stay informed about their property.</p></article>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div>
+        <p class="eyebrow">ABOUT KRAM MANAGEMENT</p>
+        <h2>Professional management. Personal attention.</h2>
+      </div>
+      <div>
+        <p>Kram Management is built around a simple idea: property management should feel organized, responsive, and personal. We work to keep communication clear, details handled, and properties cared for.</p>
+        <p>Our goal is to give property owners confidence while providing residents with a professional point of contact.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="contact-copy">
+        <p class="eyebrow">CONTACT</p>
+        <h2>Let’s talk about your property.</h2>
+        <p>Reach out to discuss your property management needs.</p>
+        <a class="email-link" href="mailto:managementkram@gmail.com">managementkram@gmail.com</a>
+      </div>
+      <div class="contact-card">
+        <div><strong>Phone</strong><a href="tel:+17869562068">786 956 2068</a></div>
+        <div><strong>Email</strong><a href="mailto:managementkram@gmail.com">managementkram@gmail.com</a></div>
+        <div><strong>Office</strong><p>7708 NW 6th Ct<br>Miami, FL 33150</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <img src="kram-signature.png" alt="Kram Management">
+      <span>PROPERTY MANAGER</span>
+    </div>
+    <p>© 2026 Kram Management. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('nav');
+    toggle.addEventListener('click', () => nav.classList.toggle('open'));
+    document.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+  </script>
+</body>
+</html>
